@@ -1,0 +1,3 @@
+# Artist Information Checklist (27.2)
+Statuses: PROVIDED / MISSING / DRAFTED - AWAITING APPROVAL / APPROVED / NOT APPLICABLE.
+All items currently **MISSING**: preferred public name, title, short + full bio, location, portrait, brand/colours/fonts/logo, per-artwork data (title, story, category, medium, dimensions, year, original/commissioned, price preference, availability, copyright permission, image files, alt text), services and commission rules, contact email/phone/WhatsApp/Instagram/other, contact hours, default language, reviewable languages, approved translations, final content approver.

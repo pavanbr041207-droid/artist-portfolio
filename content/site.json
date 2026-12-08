@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "settings": {
+    "siteName": "Artist name (placeholder)",
+    "heroTitle": "Artist portfolio",
+    "heroBody": "Design preview. The real artist name, story and artworks replace this text once the artist approves them.",
+    "showPlaceholderLabel": true,
+    "allowSearchIndexing": false
+  },
+  "contact": {
+    "email": "",
+    "whatsapp": "",
+    "instagram": "",
+    "location": "",
+    "hours": ""
+  },
+  "about": {
+    "story": "Placeholder. The artist's own words about their path and work go here.\n\nNo biography, awards or exhibitions are shown until the artist supplies and approves them.",
+    "approach": "Placeholder. Materials, process and influences go here once the artist supplies them.",
+    "portrait": null
+  },
+  "series": [
+    {
+      "id": "series-one",
+      "label": "Series one"
+    },
+    {
+      "id": "series-two",
+      "label": "Series two"
+    },
+    {
+      "id": "series-three",
+      "label": "Series three"
+    }
+  ],
+  "artworks": [
+    {
+      "slug": "placeholder-artwork-1",
+      "title": "Placeholder artwork 1",
+      "series": "series-one",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": true,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-2",
+      "title": "Placeholder artwork 2",
+      "series": "series-two",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": true,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-3",
+      "title": "Placeholder artwork 3",
+      "series": "series-three",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": true,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-4",
+      "title": "Placeholder artwork 4",
+      "series": "series-one",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": true,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-5",
+      "title": "Placeholder artwork 5",
+      "series": "series-two",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": true,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-6",
+      "title": "Placeholder artwork 6",
+      "series": "series-three",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": true,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-7",
+      "title": "Placeholder artwork 7",
+      "series": "series-one",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": false,
+      "published": true
+    },
+    {
+      "slug": "placeholder-artwork-8",
+      "title": "Placeholder artwork 8",
+      "series": "series-two",
+      "year": "Year pending",
+      "medium": "Medium pending",
+      "size": "Size pending",
+      "availability": "Availability pending",
+      "description": "Placeholder description. The artist writes the story of this work.",
+      "image": null,
+      "featured": false,
+      "published": true
+    }
+  ],
+  "achievements": [],
+  "services": [
+    {
+      "id": "original-artworks",
+      "title": "Original artworks",
+      "body": "Details pending."
+    },
+    {
+      "id": "commissions",
+      "title": "Commissions",
+      "body": "Process, pricing and timing pending."
+    },
+    {
+      "id": "enquiries",
+      "title": "Enquiries",
+      "body": "Contact details pending."
+    }
+  ],
+  "steps": [
+    {
+      "id": "enquire",
+      "title": "Enquire",
+      "body": "Details pending."
+    },
+    {
+      "id": "quote",
+      "title": "Quote",
+      "body": "Details pending."
+    },
+    {
+      "id": "create",
+      "title": "Create",
+      "body": "Details pending."
+    },
+    {
+      "id": "deliver",
+      "title": "Deliver",
+      "body": "Details pending."
+    }
+  ]
+}

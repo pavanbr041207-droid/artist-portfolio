@@ -1,0 +1,46 @@
+{
+  "name": "artist-portfolio",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Artist portfolio and commission platform (S-001 foundation scaffold, UNVERIFIED build)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types \"tests/*.test.ts\"",
+    "check": "bash scripts/check.sh",
+    "package": "bash scripts/package.sh",
+    "build:static": "STATIC_EXPORT=1 next build",
+    "admin": "node --experimental-strip-types --no-warnings tools/admin/server.ts",
+    "launch-check": "node --experimental-strip-types --no-warnings tools/launch-check.ts",
+    "live-check": "node --experimental-strip-types --no-warnings tools/live-check.ts",
+    "sync-content": "node --experimental-strip-types --no-warnings tools/sync-content.ts",
+    "build:cloudflare": "npm run sync-content && npm run build:static",
+    "online:secrets": "node --experimental-strip-types --no-warnings tools/online/make-secrets.ts",
+    "online:dev": "npm run build:static && npx wrangler pages dev out --d1 DB=artist-portfolio --compatibility-date=2024-11-01"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.0.0",
+    "postcss": "^8.5.10",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.5.0"
+  },
+  "overrides": {
+    "postcss": "$postcss"
+  }
+}

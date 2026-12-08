@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens. PLACEHOLDER palette: final colours need artist approval (D-006).
+   Contrast checked by tests/design.test.ts (WCAG AA 4.5:1 for text pairs). */
+:root {
+  --color-surface: #faf7f2;
+  --color-ink: #26231f;
+  --color-muted: #6b655b;
+  --color-line: #e4ddd2;
+  --color-accent: #8c5a3c;
+}
+
+html {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+/* Side padding that also clears phone notches when the phone is turned sideways. */
+.safe-x {
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+}
+@media (min-width: 640px) {
+  .safe-x {
+    padding-left: max(2rem, env(safe-area-inset-left));
+    padding-right: max(2rem, env(safe-area-inset-right));
+  }
+}
+
+/* Full-screen hero on tall screens. 100svh = visible height with phone browser bars. */
+.hero-min { min-height: 100vh; min-height: 100svh; }
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-min { min-height: 0; }
+}
+
+/* Anchor jumps stop below the sticky header (header is not sticky on short landscape screens). */
+section[id] { scroll-margin-top: 4.5rem; }
+@media (max-height: 500px) and (orientation: landscape) {
+  section[id] { scroll-margin-top: 0; }
+}
+
+.btn {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+.btn-primary { background: var(--color-accent); color: var(--color-surface); }
+.btn-secondary { background: transparent; color: var(--color-accent); }
+@media (hover: hover) {
+  .btn-primary:hover { filter: brightness(0.92); }
+  .btn-secondary:hover { background: var(--color-line); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Polish: gentle entrance and card hover. Reduced motion is handled by the block above. */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.fade-up { animation: fade-up 0.5s ease-out both; }
+
+.card-link { display: block; text-decoration: none; transition: transform 0.25s ease; }
+@media (hover: hover) {
+  .card-link:hover { transform: translateY(-3px); }
+  .card-link:hover .card-title { color: var(--color-accent); }
+}
